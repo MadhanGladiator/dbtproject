@@ -79,6 +79,5 @@ select * from dbt_madhangladiator.tables.orders
 GRANT SELECT ON TABLE newdbt.NEWDB.DBT_MADHANGLADIATOR.orders TO ROLE accountadmin;
 
 SELECT CURRENT_ROLE();
-select current_user();
-
+select current_user()
 
